@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+*.dta
+*.zip
+.env
+__pycache__/
+.venv/
+*.joblib
+*.pkl
